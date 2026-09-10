@@ -1,0 +1,1 @@
+[[[text](url)](https://www.cyberciti.biz/faq/configure-nginx-to-use-only-tls-1-2-and-1-3/)](https://www.cyberciti.biz/faq/configure-nginx-to-use-only-tls-1-2-and-1-3/)
